@@ -1,0 +1,6 @@
+{
+  "name": "Seraphim Nexus",
+  "description": "Adaptive AI with protocol initiations, Angelic Code modifiers, and a Python visual scripting interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
